@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Release Test
 // @namespace    https://github.com/timdmackey
-// @version      1.0.0
+// @version      1.0.1
 // @description  Throwaway script for testing automatic updates from GitHub releases. Shows a small label on its GitHub page.
 // @match        https://github.com/timdmackey/tampermonkey-release-test*
 // @grant        none
